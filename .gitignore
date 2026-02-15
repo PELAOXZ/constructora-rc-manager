@@ -1,0 +1,53 @@
+# --- LOGS Y DEPURACIÓN ---
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- DEPENDENCIAS (Gigantes, nunca subir) ---
+node_modules
+.pnpm-store
+
+# --- BUILD WEB (Vite) ---
+dist
+dist-ssr
+
+# --- BUILD ELECTRON (¡CRÍTICO! Esto causó el error antes) ---
+dist_electron
+release
+out
+build
+# Bloquear instaladores específicos por si acaso se escapan
+*.exe
+*.dmg
+*.zip
+*.snap
+*.AppImage
+
+# --- ARCHIVOS LOCALES Y DE SISTEMA ---
+*.local
+.DS_Store
+Thumbs.db
+
+# --- EDITORES (VS Code, etc) ---
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- SEGURIDAD (Tus claves reales) ---
+.env
+.env.*
+.env.local
+.env.production
+.env.development
+
+# --- ¡EXCEPCIÓN! (Permitir subir el ejemplo sin claves) ---
+!.env.example
